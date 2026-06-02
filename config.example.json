@@ -1,0 +1,6 @@
+{
+  "token": "YOUR_MARKETDATA_TOKEN",
+  "symbols": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "TSLA", "SPY"],
+  "refreshSeconds": 60,
+  "scrollPointsPerSecond": 40
+}

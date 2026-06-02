@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcodeproj
+DerivedData/
+*.app/
+.claude/
+# Never commit a real config (it holds your API token); only the example is tracked.
+config.json
